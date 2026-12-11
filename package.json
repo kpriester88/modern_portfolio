@@ -3,7 +3,7 @@
     "version": "1.0.0",
     "description": "modern portfolio website",
     "main": "index.js",
-    "homepage": "https://kpriester88.github.io/modern_portfoilo",
+    "homepage": "https://kpriester88.github.io/modern_portfolio",
     "scripts": {
         "sass": "sass --watch scss:dist/css --no-source-map",
         "deploy": "gh-pages -d dist"
